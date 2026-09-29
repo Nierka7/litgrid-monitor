@@ -1099,8 +1099,8 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 200,
-    "Laisva_galia_kaupikliams": 0,
-    "Rezervuota_galia_kaupikliams": 200,
+    "Laisva_galia_kaupikliams": 40,
+    "Rezervuota_galia_kaupikliams": 160,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
