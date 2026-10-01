@@ -140,11 +140,11 @@
     "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "10": {
-    "Laisva_prijungimo_galia_VE": 63,
+    "Laisva_prijungimo_galia_VE": 60,
     "Laisva_prijungimo_galia_SE": 0,
     "Rezer_ESO_tinklo_galia_VE": 34,
     "Rezer_ESO_tinklo_galia_SE": 40,
-    "Rezer_VE_tinklo_galia_LIT_ESO": 23,
+    "Rezer_VE_tinklo_galia_LIT_ESO": 26,
     "Rezer_SE_tinklo_galia_LIT_ESO": 80,
     "Zonos_pralaidumas": 120,
     "Laisva_galia_kaupikliams": 0,
@@ -427,11 +427,11 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 5,
     "Rezer_SE_tinklo_galia_LIT_ESO": 59,
     "Zonos_pralaidumas": 70,
-    "Laisva_galia_kaupikliams": 0,
+    "Laisva_galia_kaupikliams": 55,
     "Rezervuota_galia_kaupikliams": 0,
     "Atributas_12": 15,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": null
+    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "31": {
     "Laisva_prijungimo_galia_VE": 0,
@@ -473,7 +473,7 @@
     "Rezervuota_galia_kaupikliams": 40,
     "Atributas_12": 30,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
+    "Papildoma_informacija": null
   },
   "34": {
     "Laisva_prijungimo_galia_VE": 61,
@@ -487,7 +487,7 @@
     "Rezervuota_galia_kaupikliams": 55,
     "Atributas_12": 82,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi. Rezervuota LITGRID tinklo galia skirstomojo tinklo operatoriaus Dainavos Elektra atbuliniam srautui dėl SE - 5MW ir dėl EEKĮ - 3MW"
+    "Papildoma_informacija": "Rezervuota LITGRID tinklo galia skirstomojo tinklo operatoriaus Dainavos Elektra atbuliniam srautui dėl SE - 5MW ir dėl EEKĮ - 3MW"
   },
   "35": {
     "Laisva_prijungimo_galia_VE": 54,
@@ -781,7 +781,7 @@
     "Rezervuota_galia_kaupikliams": 0,
     "Atributas_12": 30,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
+    "Papildoma_informacija": null
   },
   "56": {
     "Laisva_prijungimo_galia_VE": 62,
@@ -805,11 +805,11 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 35,
     "Rezer_SE_tinklo_galia_LIT_ESO": 58,
     "Zonos_pralaidumas": 70,
-    "Laisva_galia_kaupikliams": 0,
+    "Laisva_galia_kaupikliams": 55,
     "Rezervuota_galia_kaupikliams": 0,
     "Atributas_12": 15,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": null
+    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "58": {
     "Laisva_prijungimo_galia_VE": 0,
@@ -907,7 +907,7 @@
     "Rezervuota_galia_kaupikliams": 0,
     "Atributas_12": 50,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
+    "Papildoma_informacija": null
   },
   "66": {
     "Laisva_prijungimo_galia_VE": 0,
@@ -917,11 +917,11 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 20,
     "Zonos_pralaidumas": 70,
-    "Laisva_galia_kaupikliams": 0,
+    "Laisva_galia_kaupikliams": 49,
     "Rezervuota_galia_kaupikliams": 0,
     "Atributas_12": 21,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": null
+    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "67": {
     "Laisva_prijungimo_galia_VE": 0,
@@ -946,7 +946,7 @@
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 620,
     "Laisva_galia_kaupikliams": 3,
-    "Rezervuota_galia_kaupikliams": 617,
+    "Rezervuota_galia_kaupikliams": 637,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
@@ -1173,7 +1173,7 @@
     "Rezervuota_galia_kaupikliams": 100,
     "Atributas_12": 40,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": null
+    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "85": {
     "Laisva_prijungimo_galia_VE": 85,
@@ -1257,7 +1257,7 @@
     "Rezervuota_galia_kaupikliams": 150,
     "Atributas_12": 40,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": null
+    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "91": {
     "Laisva_prijungimo_galia_VE": 80,
@@ -1313,7 +1313,7 @@
     "Rezervuota_galia_kaupikliams": 420,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": null
+    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "95": {
     "Laisva_prijungimo_galia_VE": 0,
@@ -1341,7 +1341,7 @@
     "Rezervuota_galia_kaupikliams": 0,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": null
+    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "97": {
     "Laisva_prijungimo_galia_VE": 0,
@@ -1449,7 +1449,7 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 1240,
-    "Laisva_galia_kaupikliams": 200,
+    "Laisva_galia_kaupikliams": 300,
     "Rezervuota_galia_kaupikliams": 0,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
