@@ -133,11 +133,11 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 2,
     "Rezer_SE_tinklo_galia_LIT_ESO": 69,
     "Zonos_pralaidumas": 140,
-    "Laisva_galia_kaupikliams": 4,
-    "Rezervuota_galia_kaupikliams": 50,
+    "Laisva_galia_kaupikliams": 24,
+    "Rezervuota_galia_kaupikliams": 30,
     "Atributas_12": 20,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
+    "Papildoma_informacija": null
   },
   "10": {
     "Laisva_prijungimo_galia_VE": 60,
@@ -182,15 +182,15 @@
     "Papildoma_informacija": null
   },
   "13": {
-    "Laisva_prijungimo_galia_VE": 60,
+    "Laisva_prijungimo_galia_VE": 67,
     "Laisva_prijungimo_galia_SE": 0,
-    "Rezer_ESO_tinklo_galia_VE": 7,
+    "Rezer_ESO_tinklo_galia_VE": 0,
     "Rezer_ESO_tinklo_galia_SE": 60,
     "Rezer_VE_tinklo_galia_LIT_ESO": 3,
     "Rezer_SE_tinklo_galia_LIT_ESO": 10,
     "Zonos_pralaidumas": 70,
-    "Laisva_galia_kaupikliams": 12,
-    "Rezervuota_galia_kaupikliams": 30,
+    "Laisva_galia_kaupikliams": 27,
+    "Rezervuota_galia_kaupikliams": 15,
     "Atributas_12": 28,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": "Pralaidumo zona, kuriai galioja teismo pritaikytos laikinosios apsaugos priemonės, apribojančios išankstinių prijungimo sąlygų išdavimą ir laisvų pralaidumų rezervaciją (įskaitant ketinimų protokolų pasirašymą) šioje zonoje vėjo elektrinėms (60 MW apimtyje) ir energijos kaupimo įrenginiams (12 MW apimtyje) iki laikinųjų apsaugos priemonių galiojimo pabaigos. Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
@@ -238,9 +238,9 @@
     "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "17": {
-    "Laisva_prijungimo_galia_VE": 8,
+    "Laisva_prijungimo_galia_VE": 36,
     "Laisva_prijungimo_galia_SE": 0,
-    "Rezer_ESO_tinklo_galia_VE": 28,
+    "Rezer_ESO_tinklo_galia_VE": 0,
     "Rezer_ESO_tinklo_galia_SE": 0,
     "Rezer_VE_tinklo_galia_LIT_ESO": 12,
     "Rezer_SE_tinklo_galia_LIT_ESO": 27,
@@ -281,9 +281,9 @@
   },
   "20": {
     "Laisva_prijungimo_galia_VE": 0,
-    "Laisva_prijungimo_galia_SE": 0,
+    "Laisva_prijungimo_galia_SE": 13,
     "Rezer_ESO_tinklo_galia_VE": 64,
-    "Rezer_ESO_tinklo_galia_SE": 20,
+    "Rezer_ESO_tinklo_galia_SE": 7,
     "Rezer_VE_tinklo_galia_LIT_ESO": 6,
     "Rezer_SE_tinklo_galia_LIT_ESO": 50,
     "Zonos_pralaidumas": 70,
@@ -1057,8 +1057,8 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 620,
-    "Laisva_galia_kaupikliams": 106,
-    "Rezervuota_galia_kaupikliams": 514,
+    "Laisva_galia_kaupikliams": 206,
+    "Rezervuota_galia_kaupikliams": 414,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
@@ -1169,11 +1169,11 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 6,
     "Rezer_SE_tinklo_galia_LIT_ESO": 83,
     "Zonos_pralaidumas": 250,
-    "Laisva_galia_kaupikliams": 50,
-    "Rezervuota_galia_kaupikliams": 100,
+    "Laisva_galia_kaupikliams": 100,
+    "Rezervuota_galia_kaupikliams": 50,
     "Atributas_12": 40,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
+    "Papildoma_informacija": null
   },
   "85": {
     "Laisva_prijungimo_galia_VE": 85,
@@ -1393,8 +1393,8 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 1360,
-    "Laisva_galia_kaupikliams": 280,
-    "Rezervuota_galia_kaupikliams": 100,
+    "Laisva_galia_kaupikliams": 380,
+    "Rezervuota_galia_kaupikliams": 0,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
@@ -1463,8 +1463,8 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 1480,
-    "Laisva_galia_kaupikliams": 0,
-    "Rezervuota_galia_kaupikliams": 560,
+    "Laisva_galia_kaupikliams": 140,
+    "Rezervuota_galia_kaupikliams": 420,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
