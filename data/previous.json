@@ -133,8 +133,8 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 2,
     "Rezer_SE_tinklo_galia_LIT_ESO": 69,
     "Zonos_pralaidumas": 140,
-    "Laisva_galia_kaupikliams": 24,
-    "Rezervuota_galia_kaupikliams": 30,
+    "Laisva_galia_kaupikliams": 0,
+    "Rezervuota_galia_kaupikliams": 54,
     "Atributas_12": 20,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
@@ -182,9 +182,9 @@
     "Papildoma_informacija": null
   },
   "13": {
-    "Laisva_prijungimo_galia_VE": 67,
+    "Laisva_prijungimo_galia_VE": 60,
     "Laisva_prijungimo_galia_SE": 0,
-    "Rezer_ESO_tinklo_galia_VE": 0,
+    "Rezer_ESO_tinklo_galia_VE": 7,
     "Rezer_ESO_tinklo_galia_SE": 60,
     "Rezer_VE_tinklo_galia_LIT_ESO": 3,
     "Rezer_SE_tinklo_galia_LIT_ESO": 10,
@@ -238,9 +238,9 @@
     "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "17": {
-    "Laisva_prijungimo_galia_VE": 36,
+    "Laisva_prijungimo_galia_VE": 8,
     "Laisva_prijungimo_galia_SE": 0,
-    "Rezer_ESO_tinklo_galia_VE": 0,
+    "Rezer_ESO_tinklo_galia_VE": 28,
     "Rezer_ESO_tinklo_galia_SE": 0,
     "Rezer_VE_tinklo_galia_LIT_ESO": 12,
     "Rezer_SE_tinklo_galia_LIT_ESO": 27,
@@ -945,22 +945,22 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 620,
-    "Laisva_galia_kaupikliams": 153,
-    "Rezervuota_galia_kaupikliams": 487,
+    "Laisva_galia_kaupikliams": 0,
+    "Rezervuota_galia_kaupikliams": 640,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
   },
   "69": {
     "Laisva_prijungimo_galia_VE": 0,
-    "Laisva_prijungimo_galia_SE": 532,
+    "Laisva_prijungimo_galia_SE": 528,
     "Rezer_ESO_tinklo_galia_VE": 542,
-    "Rezer_ESO_tinklo_galia_SE": 68,
+    "Rezer_ESO_tinklo_galia_SE": 72,
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 600,
-    "Laisva_galia_kaupikliams": 318,
-    "Rezervuota_galia_kaupikliams": 282,
+    "Laisva_galia_kaupikliams": 0,
+    "Rezervuota_galia_kaupikliams": 600,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
@@ -980,8 +980,8 @@
     "Papildoma_informacija": "Šios zonos pralaidumai susiję su 77 zonos pralaidumais."
   },
   "71": {
-    "Laisva_prijungimo_galia_VE": 122,
-    "Laisva_prijungimo_galia_SE": 471,
+    "Laisva_prijungimo_galia_VE": 0,
+    "Laisva_prijungimo_galia_SE": 440,
     "Rezer_ESO_tinklo_galia_VE": 0,
     "Rezer_ESO_tinklo_galia_SE": 300,
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
@@ -1064,10 +1064,10 @@
     "Papildoma_informacija": null
   },
   "77": {
-    "Laisva_prijungimo_galia_VE": 122,
-    "Laisva_prijungimo_galia_SE": 230,
-    "Rezer_ESO_tinklo_galia_VE": 1238,
-    "Rezer_ESO_tinklo_galia_SE": 731,
+    "Laisva_prijungimo_galia_VE": 0,
+    "Laisva_prijungimo_galia_SE": 199,
+    "Rezer_ESO_tinklo_galia_VE": 1360,
+    "Rezer_ESO_tinklo_galia_SE": 762,
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 1360,
@@ -1099,11 +1099,11 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 200,
-    "Laisva_galia_kaupikliams": 82,
-    "Rezervuota_galia_kaupikliams": 118,
+    "Laisva_galia_kaupikliams": 42,
+    "Rezervuota_galia_kaupikliams": 158,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
-    "Papildoma_informacija": null
+    "Papildoma_informacija": "Šioje zonoje nėra laisvų pralaidumų EEKĮ krovimuisi"
   },
   "80": {
     "Laisva_prijungimo_galia_VE": 0,
@@ -1169,8 +1169,8 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 6,
     "Rezer_SE_tinklo_galia_LIT_ESO": 83,
     "Zonos_pralaidumas": 250,
-    "Laisva_galia_kaupikliams": 100,
-    "Rezervuota_galia_kaupikliams": 50,
+    "Laisva_galia_kaupikliams": 0,
+    "Rezervuota_galia_kaupikliams": 150,
     "Atributas_12": 40,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
@@ -1323,8 +1323,8 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 1400,
-    "Laisva_galia_kaupikliams": 1300,
-    "Rezervuota_galia_kaupikliams": 100,
+    "Laisva_galia_kaupikliams": 710,
+    "Rezervuota_galia_kaupikliams": 690,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
@@ -1365,15 +1365,15 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 1200,
-    "Laisva_galia_kaupikliams": 400,
-    "Rezervuota_galia_kaupikliams": 0,
+    "Laisva_galia_kaupikliams": 0,
+    "Rezervuota_galia_kaupikliams": 400,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
   },
   "99": {
-    "Laisva_prijungimo_galia_VE": 122,
-    "Laisva_prijungimo_galia_SE": 230,
+    "Laisva_prijungimo_galia_VE": 0,
+    "Laisva_prijungimo_galia_SE": 199,
     "Rezer_ESO_tinklo_galia_VE": 0,
     "Rezer_ESO_tinklo_galia_SE": 0,
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
@@ -1393,8 +1393,8 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 1360,
-    "Laisva_galia_kaupikliams": 380,
-    "Rezervuota_galia_kaupikliams": 0,
+    "Laisva_galia_kaupikliams": 280,
+    "Rezervuota_galia_kaupikliams": 100,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
@@ -1414,8 +1414,8 @@
     "Papildoma_informacija": null
   },
   "102": {
-    "Laisva_prijungimo_galia_VE": 122,
-    "Laisva_prijungimo_galia_SE": 471,
+    "Laisva_prijungimo_galia_VE": 0,
+    "Laisva_prijungimo_galia_SE": 440,
     "Rezer_ESO_tinklo_galia_VE": 0,
     "Rezer_ESO_tinklo_galia_SE": 0,
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
@@ -1428,8 +1428,8 @@
     "Papildoma_informacija": null
   },
   "103": {
-    "Laisva_prijungimo_galia_VE": 1008,
-    "Laisva_prijungimo_galia_SE": 982,
+    "Laisva_prijungimo_galia_VE": 886,
+    "Laisva_prijungimo_galia_SE": 951,
     "Rezer_ESO_tinklo_galia_VE": 0,
     "Rezer_ESO_tinklo_galia_SE": 0,
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
@@ -1463,8 +1463,8 @@
     "Rezer_VE_tinklo_galia_LIT_ESO": 0,
     "Rezer_SE_tinklo_galia_LIT_ESO": 0,
     "Zonos_pralaidumas": 1480,
-    "Laisva_galia_kaupikliams": 420,
-    "Rezervuota_galia_kaupikliams": 140,
+    "Laisva_galia_kaupikliams": 140,
+    "Rezervuota_galia_kaupikliams": 420,
     "Atributas_12": 0,
     "Rez_prij_galia_LITGRID_kaup": null,
     "Papildoma_informacija": null
